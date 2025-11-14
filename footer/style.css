@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+}
+footer{
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* 1 - Simple Center */
+.footer1{
+    background: #f3f3f3;
+    text-align: center;
+}
+
+/* 2 - Three Column */
+.footer2{
+    background: #e8e8ff;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 10%;
+}
+.footer2 ul{
+    list-style: none;
+    padding-top: 10px;
+}
+
+/* 3 - Four Column */
+.footer3{
+    background: #f7f7f7;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 5%;
+}
+
+/* 4 - Social Icon Footer */
+.footer4{
+    background: #fff1e6;
+    text-align: center;
+}
+.footer4 .icons span{
+    font-size: 30px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+
+/* 5 - Newsletter */
+.footer5{
+    background: #eef6ff;
+    text-align: center;
+}
+.footer5 input{
+    padding: 10px;
+    width: 250px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+.footer5 button{
+    padding: 10px 20px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+    border-radius: 6px;
+}
+
+/* 6 - Contact Footer */
+.footer6{
+    background: #fff3f3;
+    text-align: center;
+}
+
+/* 7 - Copyright + Links */
+.footer7{
+    background: #e5e5e5;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 8%;
+}
+.footer7 .links span{
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+/* 8 - Big Footer */
+.footer8{
+    background: #eaf2ff;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 8%;
+}
+.footer8 .big-col p{
+    margin-top: 8px;
+}
+
+/* 9 - Dark Footer */
+.footer9{
+    background: #111;
+    color: white;
+    text-align: center;
+}
+
+/* 10 - Minimal Footer */
+.footer10{
+    background: #fafafa;
+    text-align: center;
+    color: #444;
+}

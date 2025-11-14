@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="hero hero-layout" id="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">Your Perfect Hero Title Goes Here</h1>
+
+        <p class="hero-subtext">
+            Use this universal hero section for any website. You can easily turn 
+            it into travel, agency, portfolio, product, landing page, anything you want.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#" class="btn primary">Get Started</a>
+            <a href="#" class="btn secondary">Learn More</a>
+        </div>
+
+        <!-- OPTIONAL SEARCH BOX -->
+        <div class="hero-search">
+            <input type="text" placeholder="Search destinations...">
+            <button>Search</button>
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://i.ibb.co/7Yt7gmx/travel.jpg" alt="Hero Image">
+    </div>
+</section>
+
+
+
+
+<!--Normal-->
+<section class="hero">
+    <div class="hero-left">
+        <h1>Make Your Travel<br>More Comfortable</h1>
+
+        <p>
+            Explore the world with our best travel services. 
+            We provide top-rated hotels, tour packages, and easy bookings.
+        </p>
+
+        <a href="#" class="hero-btn">Get Started</a>
+    </div>
+
+    <div class="hero-right">
+        <img src="https://i.ibb.co/7Yt7gmx/travel.jpg" alt="Hero Image">
+    </div>
+</section>
+
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.hero{
+    width: 90%;
+    margin: auto;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.hero-left{
+    width: 50%;
+}
+
+.hero-left h1{
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-left p{
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.hero-btn{
+    display: inline-block;
+    padding: 12px 25px;
+    background: #4f46e5;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-right{
+    width: 50%;
+}
+
+.hero-right img{
+    width: 100%;
+    border-radius: 12px;
+}
+
+/* Responsive */
+@media(max-width: 768px){
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-left, .hero-right{
+        width: 100%;
+    }
+
+    .hero-left h1{
+        font-size: 36px;
+    }
+}
+
+</body>
+</html>
